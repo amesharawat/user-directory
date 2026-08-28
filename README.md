@@ -1,5 +1,9 @@
 # User Directory
 
+## Live Demo
+
+https://user-directory-mu-0chre.vercel.app
+
 A responsive user directory application built with Next.js. The application fetches user data from the JSONPlaceholder API and allows users to browse a list of users and view detailed information for each user.
 
 This project was built as a frontend take-home assignment for Entelligo.
