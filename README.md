@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# User Directory
+
+A responsive user directory application built with Next.js. The application fetches user data from the JSONPlaceholder API and allows users to browse a list of users and view detailed information for each user.
+
+This project was built as a frontend take-home assignment for Entelligo.
+
+## Features
+
+- Fetches user data from the JSONPlaceholder API
+- Displays users in a responsive card layout
+- Dynamic user details pages
+- Loading states using skeleton components
+- Error handling with a retry option
+- Responsive design for mobile and desktop devices
+
+## Tech Stack
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- JSONPlaceholder API
+
+## Pages
+
+### Home Page
+
+The home page fetches and displays all users in a responsive card grid. Each card shows the user's name, username, email, company, and city.
+
+Clicking a card navigates to that user's details page.
+
+### User Details Page
+
+Each user has a dynamic route:
+
+`/users/[id]`
+
+The details page displays additional information including:
+
+- Name
+- Username
+- Email
+- Phone
+- Website
+- Company
+- Address
+
+## Loading and Error States
+
+The application includes loading states for both the user directory and individual user details pages.
+
+Skeleton components from shadcn/ui are displayed while route content is loading.
+
+If the user data cannot be fetched, an error screen is displayed with an option to retry the request.
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository and install the dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To create a production build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+To run the production build locally:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## API
 
-## Deploy on Vercel
+User data is fetched from the JSONPlaceholder users endpoint:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`https://jsonplaceholder.typicode.com/users`
