@@ -2,7 +2,7 @@
 
 ## Live Demo
 
-https://user-directory-mu-0chre.vercel.app
+https://user-directory-mu-ochre.vercel.app/
 
 A responsive user directory application built with Next.js. The application fetches user data from the JSONPlaceholder API and allows users to browse a list of users and view detailed information for each user.
 
